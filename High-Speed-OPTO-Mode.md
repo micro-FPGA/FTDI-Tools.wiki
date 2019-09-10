@@ -3,7 +3,8 @@ FTDI FT2232H channel B can be used in special mode "high speed opto" - this mode
 # Compatible Hardware
 |Product|FTDI Device|Modes|Default Mode|FPGA Type|
 |-------|-----------|-----|------------|---------|
-|[AnalogMAX](https://wiki.trenz-electronic.de/display/PD/TEI0015+-+AnalogMAX+DAQ1)|FT2232H|UART/OPTO|UART|10M08|
+|[MAX1000](https://wiki.trenz-electronic.de/display/PD/TEI0001+-+MAX1000)|FT2232H|UART/OPTO|UART|10M08|
+|[AnalogMAX](https://wiki.trenz-electronic.de/display/PD/TEI0010+-+AnalogMax)|FT2232H|UART/OPTO|UART|10M08|
 |[AnalogMAX DAQ1](https://wiki.trenz-electronic.de/display/PD/TEI0015+-+AnalogMAX+DAQ1)|FT2232H|UART/OPTO/AFIFO|AFIFO 245|10M08|
 |[AnalogMAX DAQ2](https://wiki.trenz-electronic.de/display/PD/TEI0016+-+AnalogMAX+DAQ2)|FT2232H|UART/OPTO/AFIFO|AFIFO 245|10M08|
 
