@@ -1,5 +1,9 @@
 FTDI FT2232H channel B can be used in special mode "high speed opto" - this mode is not limited to opto-isolation use cases. The benefit of opto mode is increased interface speed and fully transparent operation on the host (no change of application code needed).
 
+# Requirements
+Supported FTDI devices
+* FT2232H
+
 
 # Compatible Hardware
 |Product|FTDI Device|Modes|Default Mode|FPGA Type|
