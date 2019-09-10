@@ -9,7 +9,7 @@ AnalogMAX DAQ1 and DAQ2 in REV 1 did use opto-isolate mode.
 # IP Cores
 
 # Host Application
-
+FTDI devices in opto mode will be visible as normal UART devices on the host and no special drivers or settings are needed, also UART setting on the host are not used, there is no difference what baud-rate is selected the interface works at maximum speed anyway.
 
 # FTDI EEPROM settings
 High speed opto mode requires one simple setting to be done in the FTDI EEPROM to enable the opto-mode, this can be done with the FTDI tool FT_PROG.
