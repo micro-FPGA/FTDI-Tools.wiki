@@ -11,7 +11,7 @@ FTDI FT2232H channel B can be used in special mode "high speed opto" - this mode
 |[MAX1000](https://wiki.trenz-electronic.de/display/PD/TEI0001+-+MAX1000)|FT2232H|UART/OPTO|UART|10M08|
 
 # Known products using opto-mode
-AnalogMAX DAQ1 and DAQ2 in REV 1 did use opto-isolate mode.
+AnalogMAX DAQ1 and DAQ2 in REV 1 did use opto-isolate mode. LXO2000 was used in opto mode for early DSD Audio experiments. 
 
 # IP Cores
 TBD
