@@ -1,4 +1,4 @@
-FTDI FT2232H channel B can be used in special mode "high speed opto" - this mode is not limited to opto-isolation use cases, it can also be used with direct connection to the user circuit as long as at least BDBUS[0..3] pins are connected to the FPGA/CPLD.
+FTDI FT2232H channel B can be used in special mode "high speed opto" - this mode is not limited to opto-isolation use cases. The benefit of opto mode is increased interface speed and fully transparent operation on the host (no change of application code needed).
 
 
 # Compatible Hardware
