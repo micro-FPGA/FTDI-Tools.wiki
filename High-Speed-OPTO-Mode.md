@@ -2,6 +2,7 @@ FTDI FT2232H channel B can be used in special mode "high speed opto" - this mode
 
 # Requirements
 Supported FTDI devices
+* FT2232D
 * FT2232H
 
 
