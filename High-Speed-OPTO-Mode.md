@@ -9,4 +9,6 @@ AnalogMAX DAQ1 and DAQ2 in REV 1 did use opto-isolate mode.
 High speed opto mode requires one simple setting to be done in the FTDI EEPROM to enable the opto-mode, this can be done with the FTDI tool FT_PROG.
 
 WARNING: FT_PROG will automatically ERASE the user EEPROM content at any write the EEPROM without any warnings. If the user EEPROM contains important information like Xilinx tools license, then this information would be erased and the USB adapter may be unusable.
+
+FT_PROG is provided by FTDI [FT_PROG Download](https://www.ftdichip.com/Support/Utilities.htm#FT_PROG) there is also a red warning on the download page about the "user EEPROM" issue.
  
