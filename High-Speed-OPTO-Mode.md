@@ -5,6 +5,9 @@ FTDI FT2232H channel B can be used in special mode "high speed opto" - this mode
 # Known products using opto-mode
 AnalogMAX DAQ1 and DAQ2 in REV 1 did use opto-isolate mode.
 
+# IP Cores
+
+
 # FTDI EEPROM settings
 High speed opto mode requires one simple setting to be done in the FTDI EEPROM to enable the opto-mode, this can be done with the FTDI tool FT_PROG.
 
