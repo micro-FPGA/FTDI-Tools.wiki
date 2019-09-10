@@ -8,6 +8,8 @@ AnalogMAX DAQ1 and DAQ2 in REV 1 did use opto-isolate mode.
 
 # IP Cores
 
+# Host Application
+
 
 # FTDI EEPROM settings
 High speed opto mode requires one simple setting to be done in the FTDI EEPROM to enable the opto-mode, this can be done with the FTDI tool FT_PROG.
