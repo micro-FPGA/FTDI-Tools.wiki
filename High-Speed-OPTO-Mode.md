@@ -1,15 +1,19 @@
 FTDI FT2232H channel B can be used in special mode "high speed opto" - this mode is not limited to opto-isolation use cases, it can also be used with direct connection to the user circuit as long as at least BDBUS[0..3] pins are connected to the FPGA/CPLD.
 
 # Compatible Hardware
-
+|Product|FTDI Device|Default Mode|FPGA Type|
+|-------|-----------|------------|---------|
+|[AnalogMAX DAQ1](https://wiki.trenz-electronic.de/display/PD/TEI0015+-+AnalogMAX+DAQ1)|FT2232H|AFIFO 245|10M08|
+|[AnalogMAX DAQ2](https://wiki.trenz-electronic.de/display/PD/TEI0016+-+AnalogMAX+DAQ2)|FT2232H|AFIFO 245|10M08|
 
 # Known products using opto-mode
 AnalogMAX DAQ1 and DAQ2 in REV 1 did use opto-isolate mode.
 
 # IP Cores
+TBD
 
 # Host Application
-FTDI devices in opto mode will be visible as normal UART devices on the host and no special drivers or settings are needed, also UART setting on the host are not used, there is no difference what baud-rate is selected the interface works at maximum speed anyway.
+FTDI devices in opto mode will be visible as normal UART devices on the host and no special drivers or settings (as long as EEPROM is configured) are needed, also UART settings on the host are not used, there is no difference what baud-rate is selected the interface works at maximum speed anyway.
 
 # FTDI EEPROM settings
 High speed opto mode requires one simple setting to be done in the FTDI EEPROM to enable the opto-mode, this can be done with the FTDI tool FT_PROG.
