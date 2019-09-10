@@ -30,4 +30,7 @@ High speed opto mode requires one simple setting to be done in the FTDI EEPROM t
 WARNING: FT_PROG will automatically ERASE the user EEPROM content at any write the EEPROM without any warnings. If the user EEPROM contains important information like Xilinx tools license, then this information would be erased and the USB adapter may be unusable.
 
 FT_PROG is provided by FTDI [FT_PROG Download](https://www.ftdichip.com/Support/Utilities.htm#FT_PROG) there is also a red warning on the download page about the "user EEPROM" issue.
+
+FTDI Appnote [AN-131](https://www.ftdichip.com/Support/Documents/AppNotes/AN_131_FT2232D_H_Fast%20Opto-Isolated%20Serial%20Interface%20mode.pdf) provides info about changing the EEPROM settings.
+
  
