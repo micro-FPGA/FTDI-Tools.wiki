@@ -2,6 +2,7 @@ FTDI FT2232H channel B can be used in special mode "high speed opto" - this mode
 
 # Compatible Hardware
 
+
 # Known products using opto-mode
 AnalogMAX DAQ1 and DAQ2 in REV 1 did use opto-isolate mode.
 
